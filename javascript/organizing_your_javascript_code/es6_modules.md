@@ -110,6 +110,18 @@ Now to import these variables in `two.js`! Remember that we can control what we 
 
 Note that [you cannot use template strings for the file path](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import#module-name), only single or double-quoted strings.
 
+Note By default, the browser does not understand ES6 modules. You need to explicitly specify the `type` attribute of your `<script>` tag as `module`.
+
+```html
+<html>
+  <head>
+    <!-- Other broiler plate -->
+     <script src="./two.js" type="module"></script>
+    <!-- Now you can import in your JavaScript -->
+  </head>
+</html>
+```
+
 ```javascript
 // two.js
 import { greeting, farewell } from "./one.js";
